@@ -13,9 +13,9 @@ Sistema de préstamos de biblioteca en Kotlin (aplicación de consola). PMDM · 
 ```
 src/main/kotlin/
 ├── Main.kt            Menú principal y listas mutables
-├── GestionLibros.kt   registrarLibro, listarLibros (Fases 4 y 6)
+├── GestionLibros.kt   registrarLibro, listarLibros, buscarLibro (Fases 4, 6 y 10)
 ├── GestionUsuarios.kt registrarUsuario, listarUsuarios (Fases 5 y 6)
-├── GestionPrestamos.kt realizarPrestamo, devolverLibro (Fases 7 y 8)
+├── GestionPrestamos.kt realizarPrestamo, devolverLibro, consultarPrestamosActivos (Fases 7, 8 y 9)
 ├── Libro.kt           data class Libro
 ├── Usuario.kt         data class Usuario
 └── Prestamo.kt        data class Prestamo
@@ -31,4 +31,6 @@ src/main/kotlin/
 - [x] Fase 6. Listado de libros y usuarios
 - [x] Fase 7. Realización de préstamos
 - [x] Fase 8. Devolución de libros
-- [ ] Fases 9 a 11
+- [x] Fase 9. Consulta de préstamos activos
+- [x] Fase 10. Búsqueda de libros
+- [x] Fase 11. Organización mediante funciones

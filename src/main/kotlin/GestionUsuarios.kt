@@ -42,13 +42,9 @@ fun registrarUsuario(usuarios: MutableList<Usuario>) {
 }
 
 // Devuelve true si en la lista ya hay un usuario con ese identificador.
+// Reutiliza buscarUsuarioPorId: si lo encuentra (no es null), es que existe.
 fun existeUsuario(usuarios: List<Usuario>, id: Int): Boolean {
-    for (usuario in usuarios) {
-        if (usuario.id == id) {
-            return true
-        }
-    }
-    return false
+    return buscarUsuarioPorId(usuarios, id) != null
 }
 
 // Muestra todos los usuarios. Recibe List porque solo los LEE, no los cambia.
@@ -62,4 +58,15 @@ fun listarUsuarios(usuarios: List<Usuario>) {
     for (usuario in usuarios) {
         println("${usuario.id} - ${usuario.nombre} ${usuario.apellidos}")
     }
+}
+
+// Busca un usuario por su identificador.
+// Devuelve el usuario encontrado o null si no hay ninguno con ese id.
+fun buscarUsuarioPorId(usuarios: List<Usuario>, id: Int): Usuario? {
+    for (usuario in usuarios) {
+        if (usuario.id == id) {
+            return usuario
+        }
+    }
+    return null
 }

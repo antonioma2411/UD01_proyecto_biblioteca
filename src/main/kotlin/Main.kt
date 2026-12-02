@@ -27,8 +27,8 @@ fun main() {
                 4 -> listarUsuarios(usuarios)
                 5 -> realizarPrestamo(libros, usuarios, prestamos)
                 6 -> devolverLibro(libros, prestamos)
-                7 -> mostrarPendiente("Consultar préstamos activos")
-                8 -> mostrarPendiente("Buscar libro")
+                7 -> consultarPrestamosActivos(libros, usuarios, prestamos)
+                8 -> buscarLibro(libros)
                 9 -> println("Saliendo del sistema de biblioteca. ¡Hasta pronto!")
                 else -> println("Opción no válida. Elija un número del 1 al 9.")
             }
@@ -50,9 +50,4 @@ fun mostrarMenu() {
     println("8. Buscar libro")
     println("9. Salir")
     print("Seleccione una opción: ")
-}
-
-// Aviso temporal para las opciones que todavía no están hechas
-fun mostrarPendiente(nombreOpcion: String) {
-    println("[$nombreOpcion] Opción pendiente de implementar.")
 }
